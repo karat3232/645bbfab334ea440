@@ -1,0 +1,1334 @@
+1
+00:00:19,561 --> 00:00:20,895
+Hey!
+
+2
+00:00:20,979 --> 00:00:22,689
+Come on.
+
+3
+00:00:22,772 --> 00:00:24,190
+What's going on?
+
+4
+00:00:24,274 --> 00:00:27,193
+Well, it's hard to say.
+
+5
+00:00:27,277 --> 00:00:28,862
+I want to look too!
+
+6
+00:00:28,945 --> 00:00:30,697
+Hey! Don't push!
+
+7
+00:00:30,780 --> 00:00:34,159
+{\an8}You're such a bully. It's not fair
+that you keep hogging the view.
+
+8
+00:00:34,242 --> 00:00:38,204
+{\an8}Do you even remember a time
+when I've acted fair?
+
+9
+00:00:39,330 --> 00:00:40,957
+Come to think of it, no.
+
+10
+00:00:41,041 --> 00:00:43,293
+No, I have! At least once or twice!
+
+11
+00:00:43,835 --> 00:00:45,920
+{\an8}Nothing's happening.
+
+12
+00:00:46,838 --> 00:00:47,964
+Yeah.
+
+13
+00:00:57,432 --> 00:00:58,933
+How are things lately?
+
+14
+00:00:59,017 --> 00:01:00,393
+Like what?
+
+15
+00:01:01,102 --> 00:01:04,314
+Well, your health, for example.
+
+16
+00:01:04,814 --> 00:01:05,648
+Same as always.
+
+17
+00:01:06,149 --> 00:01:09,152
+Are you and Mephisto Ⅲ getting along?
+
+18
+00:01:09,235 --> 00:01:10,070
+Same as always.
+
+19
+00:01:10,653 --> 00:01:12,072
+- Sometimes--
+- Same as always.
+
+20
+00:01:15,158 --> 00:01:16,659
+- Oh, jeez.
+- Oh, jeez.
+
+21
+00:01:17,577 --> 00:01:19,329
+Do you need something?
+
+22
+00:01:19,996 --> 00:01:23,500
+Isn't that why you sent
+Komorineko and Hyakume to get me?
+
+23
+00:01:24,834 --> 00:01:27,587
+Can't I invite you
+without needing anything?
+
+24
+00:01:27,670 --> 00:01:30,924
+We're father and son, right?
+Meeting sometimes just the two of us…
+
+25
+00:01:31,633 --> 00:01:34,803
+"How's the Millennium Kingdom plan doing?"
+
+26
+00:01:34,886 --> 00:01:37,305
+Isn't that what you want to ask?
+
+27
+00:01:41,184 --> 00:01:42,811
+Akuma Kun's duty
+
+28
+00:01:42,894 --> 00:01:47,649
+is to create the Millennium Kingdom,
+a happy paradise in the human world.
+
+29
+00:01:49,943 --> 00:01:52,237
+A happy paradise, huh?
+
+30
+00:01:54,405 --> 00:01:58,827
+What is happiness to all humans?
+
+31
+00:01:58,910 --> 00:02:02,288
+{\an8}Are they happy if there's ample food,
+clothing and shelter?
+
+32
+00:02:02,372 --> 00:02:04,082
+{\an8}Do they want self-fulfillment?
+
+33
+00:02:04,165 --> 00:02:05,625
+{\an8}Recognition from others?
+
+34
+00:02:06,126 --> 00:02:08,336
+{\an8}- The psychologist Maslow said--
+- Hold on.
+
+35
+00:02:09,754 --> 00:02:11,089
+Hey, Ichiro.
+
+36
+00:02:13,675 --> 00:02:16,845
+What is happiness to you?
+
+37
+00:02:19,848 --> 00:02:20,765
+To me?
+
+38
+00:02:27,564 --> 00:02:34,571
+AKUMA KUN
+
+39
+00:02:37,615 --> 00:02:38,533
+EPISODE THREE
+GREED
+
+40
+00:02:38,616 --> 00:02:42,537
+- Obey our command and appear before us.
+- Obey our command and appear before us.
+
+41
+00:02:43,163 --> 00:02:48,251
+<i>Aglon, tetragram, vaycheon</i>
+<i>stimulamaton ezphares</i>
+
+42
+00:02:48,751 --> 00:02:54,257
+<i>retragrammaton olyaram</i>
+<i>irion esytion existion</i>
+
+43
+00:02:54,340 --> 00:02:59,387
+<i>eryona onera orasym mozm messias soter</i>
+
+44
+00:02:59,888 --> 00:03:02,640
+<i>emanuel sabaoth adonay.</i>
+
+45
+00:03:02,724 --> 00:03:08,188
+<i>Aglon, tetragram, vaycheon</i>
+<i>stimulamaton ezphares</i>
+
+46
+00:03:08,855 --> 00:03:15,153
+<i>eryona onera orasym mozm messias soter</i>
+
+47
+00:03:15,737 --> 00:03:20,950
+<i>eryona onera orasym mozm messias soter</i>
+
+48
+00:03:21,659 --> 00:03:25,496
+<i>emanuel sabaoth adonay.</i>
+
+49
+00:03:26,080 --> 00:03:30,919
+<i>Aglon, tetragram, vaycheon</i>
+<i>stimulamaton ezphares…</i>
+
+50
+00:03:41,262 --> 00:03:43,723
+After humans acquired fire,
+
+51
+00:03:43,806 --> 00:03:47,185
+they were able to consume
+a wider variety of food.
+
+52
+00:03:47,268 --> 00:03:50,188
+Such abundant meals enlarged the brain,
+
+53
+00:03:50,271 --> 00:03:56,653
+{\an8}which in turn has led us humans
+to be above all living things.
+
+54
+00:03:56,736 --> 00:03:58,738
+In short, here is what that means.
+
+55
+00:03:59,239 --> 00:04:03,284
+People and food have
+an inseverable connection.
+
+56
+00:04:03,368 --> 00:04:07,038
+No, perhaps "fate"
+is a more suitable word.
+
+57
+00:04:07,872 --> 00:04:10,124
+That is the relationship we have.
+
+58
+00:04:11,376 --> 00:04:13,044
+And this is it.
+
+59
+00:04:13,127 --> 00:04:15,255
+{\an8}The great devil, Satan.
+
+60
+00:04:16,589 --> 00:04:20,593
+{\an8}I want to eat his flesh.
+
+61
+00:04:25,932 --> 00:04:29,143
+Mio, dinner's ready.
+
+62
+00:04:29,644 --> 00:04:30,812
+Okay!
+
+63
+00:04:32,355 --> 00:04:33,982
+- Time to eat.
+- Time to eat.
+
+64
+00:04:40,571 --> 00:04:44,951
+I wonder if Akuma Kun
+and Mephisto have eaten dinner.
+
+65
+00:04:45,535 --> 00:04:48,663
+They said they have a rich client today.
+
+66
+00:04:48,746 --> 00:04:52,917
+I bet they're having beef steaks
+instead of pork steaks.
+
+67
+00:04:58,506 --> 00:05:01,676
+I guess you shouldn't eat cheap meat.
+
+68
+00:05:01,759 --> 00:05:03,177
+But it's tasty.
+
+69
+00:05:06,764 --> 00:05:07,682
+Mr. Tobayama.
+
+70
+00:05:08,182 --> 00:05:11,185
+This meat isn't from a demon, is it?
+
+71
+00:05:13,229 --> 00:05:14,063
+Huh?
+
+72
+00:05:14,731 --> 00:05:17,358
+You want to eat Satan's flesh?
+
+73
+00:05:17,442 --> 00:05:18,818
+Why…
+
+74
+00:05:22,363 --> 00:05:23,364
+do you want this?
+
+75
+00:05:25,158 --> 00:05:27,285
+It's just for my appetite.
+
+76
+00:05:27,952 --> 00:05:31,581
+{\an8}I've eaten every possible food until now.
+
+77
+00:05:33,082 --> 00:05:36,586
+{\an8}Rare foods that
+even royalty and nobles can't eat.
+
+78
+00:05:36,669 --> 00:05:40,006
+Foul foods that even serfs wouldn't eat.
+
+79
+00:05:41,674 --> 00:05:42,592
+However!
+
+80
+00:05:44,802 --> 00:05:49,974
+Ordinary foods like this
+can't possibly satisfy my soul.
+
+81
+00:05:51,476 --> 00:05:54,896
+Something no one has ever eaten before.
+
+82
+00:05:54,979 --> 00:05:58,107
+An ingredient that is
+full of mystery and possibility.
+
+83
+00:05:58,191 --> 00:06:00,401
+That would be the flesh of demons.
+
+84
+00:06:00,485 --> 00:06:03,112
+The flesh of the great devil, Satan.
+
+85
+00:06:04,489 --> 00:06:08,993
+Oh, Satan, what do you taste like?
+
+86
+00:06:09,494 --> 00:06:12,372
+Is it the overflowing rustic taste
+of a beast?
+
+87
+00:06:12,455 --> 00:06:14,916
+Or the sweet taste of immorality?
+
+88
+00:06:14,999 --> 00:06:17,794
+When I get a bite of your flesh,
+
+89
+00:06:18,544 --> 00:06:22,924
+I have no doubt
+I'll get to savor the taste of happiness.
+
+90
+00:06:24,509 --> 00:06:26,677
+{\an8}Happiness, huh?
+
+91
+00:06:27,387 --> 00:06:31,641
+So, your request is for us
+to summon Satan, right?
+
+92
+00:06:32,141 --> 00:06:34,394
+{\an8}I'll pay all the money you want.
+
+93
+00:06:34,894 --> 00:06:36,062
+{\an8}Excuse me.
+
+94
+00:06:36,145 --> 00:06:38,231
+{\an8}Satan's a big deal!
+
+95
+00:06:38,314 --> 00:06:42,944
+{\an8}This is way different from summoning
+the occasional small fry.
+
+96
+00:06:43,528 --> 00:06:45,863
+Even if we successfully summon him,
+
+97
+00:06:45,947 --> 00:06:47,949
+there's no way
+he'd just hop onto a plate--
+
+98
+00:06:48,032 --> 00:06:51,369
+No, it depends on
+how well we negotiate with him.
+
+99
+00:06:51,452 --> 00:06:54,288
+{\an8}What? Are you planning to take this on?
+
+100
+00:06:54,372 --> 00:06:55,498
+{\an8}I didn't say that.
+
+101
+00:06:55,581 --> 00:07:00,128
+{\an8}I'm just criticizing how you automatically
+assumed we can't strike a deal with him.
+
+102
+00:07:00,211 --> 00:07:01,170
+{\an8}You're so annoying.
+
+103
+00:07:01,254 --> 00:07:03,756
+That's precisely why
+you don't have any friends.
+
+104
+00:07:03,840 --> 00:07:07,969
+- I see. Money doesn't work on Satan.
+- You always disagree with everyone.
+
+105
+00:07:08,052 --> 00:07:09,303
+I'm not disagreeing.
+
+106
+00:07:09,387 --> 00:07:10,555
+In that case…
+
+107
+00:07:12,181 --> 00:07:13,015
+What?
+
+108
+00:07:20,148 --> 00:07:22,066
+How's that, Satan?
+
+109
+00:07:22,150 --> 00:07:26,529
+I can pay you
+with all the human souls you want.
+
+110
+00:07:27,280 --> 00:07:29,240
+Let's leave, Akuma Kun.
+
+111
+00:07:29,824 --> 00:07:32,743
+This guy… is…
+
+112
+00:07:34,829 --> 00:07:37,915
+crazy!
+
+113
+00:07:56,767 --> 00:07:58,811
+Ouch, that hurt.
+
+114
+00:08:00,396 --> 00:08:02,940
+Hey, Akuma Kun!
+
+115
+00:08:03,024 --> 00:08:05,902
+Use your magic circle
+to summon me back up there!
+
+116
+00:08:13,409 --> 00:08:15,328
+And who might you be?
+
+117
+00:08:17,163 --> 00:08:20,917
+{\an8}That thing hasn't eaten for two weeks now.
+
+118
+00:08:21,000 --> 00:08:23,920
+I'm sure it must be quite hungry.
+
+119
+00:08:24,504 --> 00:08:26,172
+Are you keeping a bear or something?
+
+120
+00:08:26,797 --> 00:08:28,132
+It's a human.
+
+121
+00:08:32,011 --> 00:08:35,097
+{\an8}<i>No, perhaps "former human"</i>
+<i>would be more fitting.</i>
+
+122
+00:08:35,640 --> 00:08:37,266
+{\an8}<i>Two weeks ago,</i>
+
+123
+00:08:37,350 --> 00:08:42,480
+{\an8}<i>four sorcerers failed</i>
+<i>in their attempt to summon Satan.</i>
+
+124
+00:08:42,563 --> 00:08:44,065
+<i>Then they ended up like that.</i>
+
+125
+00:08:51,781 --> 00:08:54,534
+{\an8}Supernatural Lightning Shock!
+
+126
+00:08:57,370 --> 00:08:59,789
+I'm so hungry!
+
+127
+00:09:00,748 --> 00:09:02,792
+Supernatural Absolute Zero Freeze!
+
+128
+00:09:05,670 --> 00:09:07,672
+This is gonna make me so rich!
+
+129
+00:09:08,381 --> 00:09:11,717
+{\an8}Damn, this is my limit
+without Akuma Kun around.
+
+130
+00:09:13,886 --> 00:09:15,221
+{\an8}In that case, I'm gonna run!
+
+131
+00:09:15,304 --> 00:09:17,223
+Please kill me!
+
+132
+00:09:17,306 --> 00:09:18,933
+Hey, Akuma Kun!
+
+133
+00:09:19,559 --> 00:09:21,269
+<i>Hurry up and save me already!</i>
+
+134
+00:09:22,603 --> 00:09:24,939
+You want to save your friend, right?
+
+135
+00:09:25,022 --> 00:09:28,192
+My friend? He's my business partner.
+
+136
+00:09:28,859 --> 00:09:31,028
+And my father decided that for me.
+
+137
+00:09:31,571 --> 00:09:32,989
+What's this?
+
+138
+00:09:33,072 --> 00:09:37,201
+<i>I'll call us even</i>
+<i>on that ramen money I lent you earlier!</i>
+
+139
+00:09:38,327 --> 00:09:41,497
+Okay, fine. I guess I have no choice.
+
+140
+00:09:42,081 --> 00:09:45,042
+I'll summon the great devil Satan.
+
+141
+00:09:48,754 --> 00:09:53,217
+<i>Satan, the commander of a unit</i>
+<i>with several hundred demons in hell.</i>
+
+142
+00:09:53,759 --> 00:09:55,595
+<i>A demon above all demons.</i>
+
+143
+00:09:56,887 --> 00:10:00,016
+After a mage from the Far East
+succeeded 3,000 years ago,
+
+144
+00:10:00,516 --> 00:10:03,519
+{\an8}no one has ever
+successfully summoned Satan.
+
+145
+00:10:09,025 --> 00:10:10,109
+This is terrible.
+
+146
+00:10:11,402 --> 00:10:14,780
+Can you summon Satan
+with any kind of magic circle?
+
+147
+00:10:15,448 --> 00:10:18,492
+A grimoire with the right answer
+doesn't exist.
+
+148
+00:10:18,576 --> 00:10:23,247
+But there are standard rules
+when drawing a magic circle.
+
+149
+00:10:24,957 --> 00:10:25,958
+For example,
+
+150
+00:10:27,251 --> 00:10:29,211
+"Water" written under "fish."
+
+151
+00:10:29,962 --> 00:10:31,213
+A basic mistake.
+
+152
+00:10:32,298 --> 00:10:34,592
+{\an8}Fish that live in the water
+
+153
+00:10:34,675 --> 00:10:37,470
+{\an8}represent the unconscious mind
+in-depth in psychology.
+
+154
+00:10:38,262 --> 00:10:42,391
+In other words, it's the maternal world
+in the depths of our personalities.
+
+155
+00:10:42,892 --> 00:10:45,561
+That means the sign
+on the opposite side is…
+
+156
+00:10:46,354 --> 00:10:48,105
+<i>I'm watching your every move.</i>
+
+157
+00:10:48,898 --> 00:10:51,317
+Don't you dare try any funny business.
+
+158
+00:10:51,400 --> 00:10:53,986
+I'll burn down the entire basement.
+
+159
+00:10:55,279 --> 00:10:57,948
+<i>Would you like it rare or well-done?</i>
+
+160
+00:10:58,532 --> 00:11:01,118
+<i>All he eats is ramen anyway.</i>
+
+161
+00:11:01,202 --> 00:11:03,496
+<i>I bet he tastes cheap and crude.</i>
+
+162
+00:11:09,794 --> 00:11:12,213
+<i>Satan's summoning has been</i>
+<i>an eternal mystery.</i>
+
+163
+00:11:12,797 --> 00:11:16,050
+<i>But summoning a demon is a science</i>
+<i>based on logic and knowledge.</i>
+
+164
+00:11:16,634 --> 00:11:18,302
+<i>Then I should be able to solve it.</i>
+
+165
+00:11:27,603 --> 00:11:29,313
+- I'm rich!
+- Darn it.
+
+166
+00:11:29,814 --> 00:11:32,858
+I can't do anything
+without Akuma Kun around.
+
+167
+00:11:33,859 --> 00:11:34,819
+I'm so pathetic.
+
+168
+00:11:37,196 --> 00:11:39,281
+{\an8}The heck if that's true!
+
+169
+00:11:39,365 --> 00:11:41,534
+Supernatural Absolute Zero Freeze!
+
+170
+00:12:03,389 --> 00:12:05,182
+I am Mephisto Ⅲ!
+
+171
+00:12:05,683 --> 00:12:06,892
+{\an8}Don't underestimate me!
+
+172
+00:12:08,894 --> 00:12:11,355
+You lack manners, brat.
+
+173
+00:12:18,696 --> 00:12:20,489
+Have fun getting eaten!
+
+174
+00:12:25,995 --> 00:12:27,246
+Now then,
+
+175
+00:12:28,122 --> 00:12:29,248
+all that's left is…
+
+176
+00:12:31,834 --> 00:12:35,254
+the character that goes
+in the center of the circle.
+
+177
+00:12:35,337 --> 00:12:38,257
+Is it "salt"? "Mask?"
+
+178
+00:12:49,059 --> 00:12:50,352
+{\an8}Hold it!
+
+179
+00:12:52,146 --> 00:12:54,273
+I got out on my own.
+
+180
+00:12:54,899 --> 00:12:55,983
+It's all okay now.
+
+181
+00:12:56,484 --> 00:12:57,818
+Wait, he's gone.
+
+182
+00:12:58,486 --> 00:13:00,905
+Like I said, it's fine now, Akuma Kun.
+
+183
+00:13:00,988 --> 00:13:05,117
+{\an8}All that's left is
+to prove that this is correct.
+
+184
+00:13:06,243 --> 00:13:08,704
+{\an8}Hey, are you listening?
+
+185
+00:13:09,371 --> 00:13:12,458
+{\an8}<i>Elohim, Essaim. Elohim, Essaim.</i>
+
+186
+00:13:13,209 --> 00:13:15,127
+{\an8}I entreat thee.
+
+187
+00:13:20,049 --> 00:13:22,593
+{\an8}Spirit of the corrupt realm,
+
+188
+00:13:23,219 --> 00:13:24,720
+{\an8}awaken from thy slumber.
+
+189
+00:13:24,804 --> 00:13:27,014
+- You idiot.
+- Appear from the vapor.
+
+190
+00:13:27,515 --> 00:13:30,518
+In the name of the father of all humanity,
+I command thee!
+
+191
+00:13:31,519 --> 00:13:33,395
+Yes…
+
+192
+00:13:33,896 --> 00:13:35,189
+Keep going.
+
+193
+00:13:36,774 --> 00:13:39,193
+Come, Satan!
+
+194
+00:13:39,276 --> 00:13:40,236
+{\an8}Stop!
+
+195
+00:13:40,736 --> 00:13:45,491
+{\an8}It doesn't matter anymore
+if it's right or wrong!
+
+196
+00:13:45,574 --> 00:13:47,743
+{\an8}Obey my call!
+
+197
+00:14:05,427 --> 00:14:08,681
+Damn, it was "mask."
+
+198
+00:14:12,393 --> 00:14:13,811
+We're becoming monsters too!
+
+199
+00:14:15,145 --> 00:14:18,691
+Sanae!
+
+200
+00:14:41,088 --> 00:14:43,048
+Huh? I'm still the same sexy guy?
+
+201
+00:14:43,132 --> 00:14:44,508
+Was it just a dream?
+
+202
+00:14:46,010 --> 00:14:47,678
+- That's impossible.
+- Huh?
+
+203
+00:14:48,429 --> 00:14:52,349
+{\an8}The summoning failed,
+and the magic circle was broken.
+
+204
+00:14:53,017 --> 00:14:53,851
+{\an8}And yet…
+
+205
+00:14:55,936 --> 00:14:59,607
+{\an8}In this world, nothing is impossible.
+
+206
+00:15:00,441 --> 00:15:02,359
+Anything can happen.
+
+207
+00:15:02,443 --> 00:15:04,612
+Isn't that maid supposed to be dead?
+
+208
+00:15:05,821 --> 00:15:08,866
+Jeez, what is going on here?
+
+209
+00:15:08,949 --> 00:15:12,369
+By the way, the magic circle you made
+
+210
+00:15:12,912 --> 00:15:14,914
+was pretty shoddy.
+
+211
+00:15:15,956 --> 00:15:19,627
+The problems go beyond
+whether you chose "salt" or "mask."
+
+212
+00:15:19,710 --> 00:15:20,711
+What?
+
+213
+00:15:24,006 --> 00:15:25,257
+Isn't that…
+
+214
+00:15:25,966 --> 00:15:27,134
+It's a heart.
+
+215
+00:15:35,476 --> 00:15:38,145
+Are you Satan?
+
+216
+00:15:39,563 --> 00:15:40,397
+What?
+
+217
+00:15:41,190 --> 00:15:43,275
+Who summoned him?
+
+218
+00:15:43,776 --> 00:15:44,902
+Summoned?
+
+219
+00:15:45,527 --> 00:15:48,489
+When I get a bite of your flesh,
+
+220
+00:15:48,572 --> 00:15:52,910
+I have no doubt
+I'll get to savor the taste of happiness.
+
+221
+00:15:54,536 --> 00:15:57,915
+<i>In other words, happiness is desire.</i>
+
+222
+00:15:58,791 --> 00:16:01,418
+<i>Demons chase after that smell.</i>
+
+223
+00:16:01,502 --> 00:16:04,004
+<i>And they see everything.</i>
+
+224
+00:16:04,505 --> 00:16:08,759
+<i>Right next to you,</i>
+<i>without even being called.</i>
+
+225
+00:16:10,260 --> 00:16:13,013
+He devoured so much desire.
+
+226
+00:16:13,514 --> 00:16:19,103
+It's like that dish
+you humans enjoy eating so much.
+
+227
+00:16:20,062 --> 00:16:22,439
+What was it called again?
+
+228
+00:16:22,523 --> 00:16:24,650
+Oh, that's right.
+
+229
+00:16:24,733 --> 00:16:25,943
+Foie gras.
+
+230
+00:16:26,819 --> 00:16:27,945
+Lick.
+
+231
+00:16:31,532 --> 00:16:33,534
+<i>Elohim, Essaim. Elohim, Essaim.</i>
+
+232
+00:16:34,159 --> 00:16:35,703
+I entreat thee.
+
+233
+00:16:37,788 --> 00:16:38,956
+Well, well.
+
+234
+00:16:39,039 --> 00:16:41,417
+Grant thee <i>Potestate Diaboli.</i>
+
+235
+00:16:45,045 --> 00:16:47,047
+Supernatural Absolute Zero Freeze!
+
+236
+00:16:50,384 --> 00:16:52,469
+Here's something extra. Take it.
+
+237
+00:17:09,903 --> 00:17:13,574
+Now then, it's time to deal with you two.
+
+238
+00:17:20,664 --> 00:17:24,126
+<i>I'm in a good mood today.</i>
+
+239
+00:17:27,796 --> 00:17:31,133
+I've found the next heart
+I want to harvest.
+
+240
+00:17:31,675 --> 00:17:34,136
+Just like that huge glutton,
+
+241
+00:17:34,219 --> 00:17:38,348
+let your desires,
+logic, and knowledge consume you.
+
+242
+00:17:39,975 --> 00:17:44,646
+{\an8}When your heart has stored up your desires
+and fattened up nice and round,
+
+243
+00:17:44,730 --> 00:17:46,356
+{\an8}we shall meet again.
+
+244
+00:17:47,232 --> 00:17:49,443
+Stay alive until then.
+
+245
+00:17:52,196 --> 00:17:55,574
+Say what you like,
+but this hallway is too long.
+
+246
+00:17:55,657 --> 00:17:57,117
+He's toying with us.
+
+247
+00:17:57,201 --> 00:17:58,285
+Dammit.
+
+248
+00:18:20,933 --> 00:18:21,975
+Gross.
+
+249
+00:18:28,941 --> 00:18:30,109
+That hurt.
+
+250
+00:18:32,694 --> 00:18:33,779
+No wait, hold on.
+
+251
+00:18:35,447 --> 00:18:36,406
+Shut up.
+
+252
+00:18:54,216 --> 00:18:55,676
+I see.
+
+253
+00:18:55,759 --> 00:18:58,637
+So he's the second Akuma Kun.
+
+254
+00:18:59,138 --> 00:19:02,975
+{\an8}The boy who was abandoned
+by both humans and demons.
+
+255
+00:19:03,475 --> 00:19:04,560
+{\an8}Interesting.
+
+256
+00:19:05,060 --> 00:19:09,898
+{\an8}He's still inexperienced, but he may be
+the key to opening the gate of Holos.
+
+257
+00:19:26,832 --> 00:19:27,666
+Hey…
+
+258
+00:19:33,463 --> 00:19:35,883
+Do you know why I punched you?
+
+259
+00:19:36,925 --> 00:19:39,386
+I put your life at risk.
+
+260
+00:19:39,469 --> 00:19:40,387
+My life?
+
+261
+00:19:40,470 --> 00:19:42,055
+Don't make light of this.
+
+262
+00:19:43,223 --> 00:19:47,019
+<i>You didn't just put my life at risk,</i>
+
+263
+00:19:47,102 --> 00:19:48,645
+<i>but your own life too.</i>
+
+264
+00:19:49,354 --> 00:19:53,150
+We were born with a purpose.
+That's why we live like this.
+
+265
+00:19:53,817 --> 00:19:56,028
+How dare you pull that kind of stunt?
+
+266
+00:19:59,239 --> 00:20:01,658
+You'll be buying me ramen
+every day for a while.
+
+267
+00:20:01,742 --> 00:20:03,702
+We're done now. Let's go.
+
+268
+00:20:19,259 --> 00:20:22,638
+{\an8}MILLENARIANISM RESEARCH INSTITUTE
+NO TRESPASSING
+
+269
+00:20:22,721 --> 00:20:24,890
+MILLENARIANISM RESEARCH INSTITUTE
+
+270
+00:20:27,226 --> 00:20:29,394
+SOY SAUCE RAMEN
+
+271
+00:20:31,730 --> 00:20:33,482
+Oh wow.
+
+272
+00:20:33,982 --> 00:20:38,946
+{\an8}We're being treated too?
+I feel kind of bad about this.
+
+273
+00:20:39,029 --> 00:20:40,489
+{\an8}It's fine.
+
+274
+00:20:40,572 --> 00:20:44,368
+{\an8}He's gotta do some good deeds,
+or he'll fall into hell.
+
+275
+00:20:44,993 --> 00:20:46,286
+{\an8}It's so good!
+
+276
+00:20:46,787 --> 00:20:48,956
+I'm so happy.
+
+277
+00:20:49,039 --> 00:20:50,707
+Isn't this great?
+
+278
+00:20:53,669 --> 00:20:56,546
+What is happiness to you?
+
+279
+00:20:58,048 --> 00:20:59,216
+To me?
+
+280
+00:21:00,634 --> 00:21:01,468
+I don't know.
+
+281
+00:21:03,178 --> 00:21:06,056
+{\an8}Why don't you start
+your search from there?
+
+282
+00:21:14,147 --> 00:21:18,860
+{\an8}KAMICHOFU ODEON CINEMA
+
+283
+00:21:51,935 --> 00:21:54,271
+{\an8}Hey, Hyakume and Komorineko.
+Were you watching?
+
+284
+00:21:54,354 --> 00:21:58,525
+{\an8}Akuma Kun, are you having trouble
+getting along with the second Akuma Kun?
+
+285
+00:21:58,608 --> 00:22:02,738
+{\an8}Even the great master who reformed
+so many demons is having trouble with him.
+
+286
+00:22:02,821 --> 00:22:05,824
+{\an8}The second Akumu Kun is acting like
+quite the big shot these days.
+
+287
+00:22:05,907 --> 00:22:07,784
+{\an8}He's actually a good kid.
+
+288
+00:22:07,868 --> 00:22:10,245
+{\an8}But I think
+he still has trouble opening up.
+
+289
+00:22:10,329 --> 00:22:13,373
+{\an8}I listen to whatever my dad says.
+
+290
+00:22:13,457 --> 00:22:16,918
+{\an8}Your dad?
+Didn't the Hyakume race go extinct? Oops.
+
+291
+00:22:17,419 --> 00:22:20,297
+{\an8}Certainly, they say that
+the Hyakume race went extinct.
+
+292
+00:22:21,006 --> 00:22:25,177
+{\an8}But Hyakume is looking for magic
+that will bring back the race, right?
+
+293
+00:22:25,260 --> 00:22:29,181
+{\an8}Yeah, that's another one of my big dreams.
+
+294
+00:22:29,264 --> 00:22:31,350
+{\an8}But I'm still totally lost on that one.
+
+295
+00:22:31,433 --> 00:22:34,436
+{\an8}You have two dreams? So greedy!
+
+296
+00:22:34,519 --> 00:22:36,063
+{\an8}But don't give up.
+
+297
+00:22:36,146 --> 00:22:38,440
+{\an8}Yeah, don't give up. Keep at it, Hyakume.
+
+298
+00:22:38,523 --> 00:22:40,942
+{\an8}Okay. You try your best too, Akuma Kun.
+
+299
+00:22:41,026 --> 00:22:42,235
+{\an8}That's right.
+
+300
+00:22:42,319 --> 00:22:46,198
+{\an8}Everyone else also seems to be doing
+their best all over the world. Yahoo!
+
+301
+00:22:46,281 --> 00:22:50,619
+{\an8}Everyone's based in their own hometowns,
+working hard at their dreams.
+
+302
+00:22:50,702 --> 00:22:53,997
+{\an8}I haven't seen everyone in a while.
+I wish I could see them.
+
+303
+00:22:54,081 --> 00:22:56,958
+{\an8}Wait, why are you in Japan, Komorineko?
+
+304
+00:22:57,042 --> 00:22:59,211
+{\an8}I'm here on vacation!
+
+305
+00:22:59,294 --> 00:23:01,671
+{\an8}Taking a vacation is a big dream of mine.
+
+306
+00:23:02,714 --> 00:23:04,883
+{\an8}Komorineko has two dreams too, then.
+
+307
+00:23:04,966 --> 00:23:07,469
+{\an8}No, I've got even more dreams than that.
+
+308
+00:23:07,552 --> 00:23:11,973
+{\an8}My biggest one is to sell Komorineko-print
+umbrellas and make them a big hit.
+
+309
+00:23:12,057 --> 00:23:17,187
+{\an8}It's a big dream. I'll control 99%
+of the world's entire umbrella market.
+
+310
+00:23:17,270 --> 00:23:18,730
+{\an8}Oh, everyone's gone.
+
+311
+00:23:37,999 --> 00:23:40,919
+{\an8}Subtitle translation by: Chul Woong Kim
+
